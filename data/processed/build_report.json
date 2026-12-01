@@ -1,0 +1,6602 @@
+{
+ "source_page": "https://www.data.gouv.fr/datasets/5b98b648634f415309d52a50",
+ "source_url": "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel",
+ "built_at": "2026-11-30T21:18:57",
+ "period": [
+  "2024-01-01",
+  "2025-12-31"
+ ],
+ "files_expected": 731,
+ "files_read": 731,
+ "files_missing": [],
+ "totals": {
+  "rows_total": 35984478,
+  "rows_kept_pollutants": 23032361,
+  "rows_invalid": 863093,
+  "rows_negative_clipped": 328787,
+  "rows_duplicate_hours": 14826,
+  "station_pollutant_days": 936798
+ },
+ "per_day": [
+  {
+   "date": "2024-01-01",
+   "rows_total": 51600,
+   "rows_kept_pollutants": 32712,
+   "rows_invalid": 1059,
+   "rows_negative_clipped": 518,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1327
+  },
+  {
+   "date": "2024-01-02",
+   "rows_total": 51936,
+   "rows_kept_pollutants": 32976,
+   "rows_invalid": 1424,
+   "rows_negative_clipped": 772,
+   "rows_duplicate_hours": 36,
+   "station_pollutant_days": 1342
+  },
+  {
+   "date": "2024-01-03",
+   "rows_total": 51864,
+   "rows_kept_pollutants": 33000,
+   "rows_invalid": 1369,
+   "rows_negative_clipped": 464,
+   "rows_duplicate_hours": 34,
+   "station_pollutant_days": 1344
+  },
+  {
+   "date": "2024-01-04",
+   "rows_total": 52032,
+   "rows_kept_pollutants": 33072,
+   "rows_invalid": 1219,
+   "rows_negative_clipped": 350,
+   "rows_duplicate_hours": 46,
+   "station_pollutant_days": 1346
+  },
+  {
+   "date": "2024-01-05",
+   "rows_total": 51864,
+   "rows_kept_pollutants": 32952,
+   "rows_invalid": 1151,
+   "rows_negative_clipped": 429,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1345
+  },
+  {
+   "date": "2024-01-06",
+   "rows_total": 51768,
+   "rows_kept_pollutants": 32904,
+   "rows_invalid": 1041,
+   "rows_negative_clipped": 503,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1335
+  },
+  {
+   "date": "2024-01-07",
+   "rows_total": 51456,
+   "rows_kept_pollutants": 32688,
+   "rows_invalid": 1106,
+   "rows_negative_clipped": 457,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1324
+  },
+  {
+   "date": "2024-01-08",
+   "rows_total": 51528,
+   "rows_kept_pollutants": 32760,
+   "rows_invalid": 1477,
+   "rows_negative_clipped": 353,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1329
+  },
+  {
+   "date": "2024-01-09",
+   "rows_total": 50664,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1478,
+   "rows_negative_clipped": 314,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-01-10",
+   "rows_total": 50256,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1188,
+   "rows_negative_clipped": 286,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-01-11",
+   "rows_total": 51408,
+   "rows_kept_pollutants": 32688,
+   "rows_invalid": 1373,
+   "rows_negative_clipped": 324,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1330
+  },
+  {
+   "date": "2024-01-12",
+   "rows_total": 50616,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1100,
+   "rows_negative_clipped": 319,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-01-13",
+   "rows_total": 51384,
+   "rows_kept_pollutants": 32712,
+   "rows_invalid": 1562,
+   "rows_negative_clipped": 290,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1324
+  },
+  {
+   "date": "2024-01-14",
+   "rows_total": 50592,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1916,
+   "rows_negative_clipped": 319,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2024-01-15",
+   "rows_total": 50568,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 2245,
+   "rows_negative_clipped": 265,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2024-01-16",
+   "rows_total": 51192,
+   "rows_kept_pollutants": 32568,
+   "rows_invalid": 1973,
+   "rows_negative_clipped": 324,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-01-17",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1885,
+   "rows_negative_clipped": 256,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-01-18",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31680,
+   "rows_invalid": 1139,
+   "rows_negative_clipped": 493,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-01-19",
+   "rows_total": 51288,
+   "rows_kept_pollutants": 32616,
+   "rows_invalid": 1230,
+   "rows_negative_clipped": 406,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1328
+  },
+  {
+   "date": "2024-01-20",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1046,
+   "rows_negative_clipped": 302,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-01-21",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1061,
+   "rows_negative_clipped": 295,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-01-22",
+   "rows_total": 50376,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1459,
+   "rows_negative_clipped": 410,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-01-23",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1297,
+   "rows_negative_clipped": 422,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-01-24",
+   "rows_total": 51096,
+   "rows_kept_pollutants": 32520,
+   "rows_invalid": 1232,
+   "rows_negative_clipped": 732,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1321
+  },
+  {
+   "date": "2024-01-25",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 958,
+   "rows_negative_clipped": 521,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-01-26",
+   "rows_total": 51096,
+   "rows_kept_pollutants": 32520,
+   "rows_invalid": 1066,
+   "rows_negative_clipped": 470,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1329
+  },
+  {
+   "date": "2024-01-27",
+   "rows_total": 50832,
+   "rows_kept_pollutants": 32352,
+   "rows_invalid": 912,
+   "rows_negative_clipped": 400,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1314
+  },
+  {
+   "date": "2024-01-28",
+   "rows_total": 50784,
+   "rows_kept_pollutants": 32304,
+   "rows_invalid": 899,
+   "rows_negative_clipped": 291,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-01-29",
+   "rows_total": 51000,
+   "rows_kept_pollutants": 32448,
+   "rows_invalid": 1195,
+   "rows_negative_clipped": 333,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1322
+  },
+  {
+   "date": "2024-01-30",
+   "rows_total": 50496,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1254,
+   "rows_negative_clipped": 415,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-01-31",
+   "rows_total": 50784,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1358,
+   "rows_negative_clipped": 437,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-02-01",
+   "rows_total": 50784,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1285,
+   "rows_negative_clipped": 484,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1311
+  },
+  {
+   "date": "2024-02-02",
+   "rows_total": 51192,
+   "rows_kept_pollutants": 32640,
+   "rows_invalid": 1224,
+   "rows_negative_clipped": 382,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1327
+  },
+  {
+   "date": "2024-02-03",
+   "rows_total": 50520,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 940,
+   "rows_negative_clipped": 513,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-02-04",
+   "rows_total": 50928,
+   "rows_kept_pollutants": 32472,
+   "rows_invalid": 1028,
+   "rows_negative_clipped": 590,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1315
+  },
+  {
+   "date": "2024-02-05",
+   "rows_total": 51288,
+   "rows_kept_pollutants": 32664,
+   "rows_invalid": 1487,
+   "rows_negative_clipped": 416,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1328
+  },
+  {
+   "date": "2024-02-06",
+   "rows_total": 51048,
+   "rows_kept_pollutants": 32544,
+   "rows_invalid": 1182,
+   "rows_negative_clipped": 430,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1325
+  },
+  {
+   "date": "2024-02-07",
+   "rows_total": 50760,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1100,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-02-08",
+   "rows_total": 50688,
+   "rows_kept_pollutants": 32184,
+   "rows_invalid": 1039,
+   "rows_negative_clipped": 589,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1314
+  },
+  {
+   "date": "2024-02-09",
+   "rows_total": 50424,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 989,
+   "rows_negative_clipped": 538,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-02-10",
+   "rows_total": 50880,
+   "rows_kept_pollutants": 32400,
+   "rows_invalid": 1036,
+   "rows_negative_clipped": 503,
+   "rows_duplicate_hours": 3,
+   "station_pollutant_days": 1317
+  },
+  {
+   "date": "2024-02-11",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31728,
+   "rows_invalid": 925,
+   "rows_negative_clipped": 494,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-02-12",
+   "rows_total": 50712,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1353,
+   "rows_negative_clipped": 397,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1318
+  },
+  {
+   "date": "2024-02-13",
+   "rows_total": 50712,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1109,
+   "rows_negative_clipped": 412,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1317
+  },
+  {
+   "date": "2024-02-14",
+   "rows_total": 50784,
+   "rows_kept_pollutants": 32304,
+   "rows_invalid": 1250,
+   "rows_negative_clipped": 435,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1319
+  },
+  {
+   "date": "2024-02-15",
+   "rows_total": 50688,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1344,
+   "rows_negative_clipped": 362,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-02-16",
+   "rows_total": 51360,
+   "rows_kept_pollutants": 32736,
+   "rows_invalid": 1514,
+   "rows_negative_clipped": 442,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1331
+  },
+  {
+   "date": "2024-02-17",
+   "rows_total": 51264,
+   "rows_kept_pollutants": 32640,
+   "rows_invalid": 1120,
+   "rows_negative_clipped": 537,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1316
+  },
+  {
+   "date": "2024-02-18",
+   "rows_total": 51288,
+   "rows_kept_pollutants": 32664,
+   "rows_invalid": 1176,
+   "rows_negative_clipped": 587,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1316
+  },
+  {
+   "date": "2024-02-19",
+   "rows_total": 51264,
+   "rows_kept_pollutants": 32688,
+   "rows_invalid": 1462,
+   "rows_negative_clipped": 569,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1325
+  },
+  {
+   "date": "2024-02-20",
+   "rows_total": 51216,
+   "rows_kept_pollutants": 32664,
+   "rows_invalid": 1318,
+   "rows_negative_clipped": 408,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1326
+  },
+  {
+   "date": "2024-02-21",
+   "rows_total": 50640,
+   "rows_kept_pollutants": 32112,
+   "rows_invalid": 1238,
+   "rows_negative_clipped": 422,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-02-22",
+   "rows_total": 50592,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1218,
+   "rows_negative_clipped": 742,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-02-23",
+   "rows_total": 50928,
+   "rows_kept_pollutants": 32520,
+   "rows_invalid": 1148,
+   "rows_negative_clipped": 704,
+   "rows_duplicate_hours": 22,
+   "station_pollutant_days": 1323
+  },
+  {
+   "date": "2024-02-24",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 1031,
+   "rows_negative_clipped": 650,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-02-25",
+   "rows_total": 50784,
+   "rows_kept_pollutants": 32400,
+   "rows_invalid": 1150,
+   "rows_negative_clipped": 715,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-02-26",
+   "rows_total": 50808,
+   "rows_kept_pollutants": 32424,
+   "rows_invalid": 1523,
+   "rows_negative_clipped": 797,
+   "rows_duplicate_hours": 22,
+   "station_pollutant_days": 1315
+  },
+  {
+   "date": "2024-02-27",
+   "rows_total": 50832,
+   "rows_kept_pollutants": 32400,
+   "rows_invalid": 1426,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1316
+  },
+  {
+   "date": "2024-02-28",
+   "rows_total": 50832,
+   "rows_kept_pollutants": 32400,
+   "rows_invalid": 1460,
+   "rows_negative_clipped": 384,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-02-29",
+   "rows_total": 50808,
+   "rows_kept_pollutants": 32376,
+   "rows_invalid": 1361,
+   "rows_negative_clipped": 509,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1314
+  },
+  {
+   "date": "2024-03-01",
+   "rows_total": 50736,
+   "rows_kept_pollutants": 32304,
+   "rows_invalid": 1375,
+   "rows_negative_clipped": 577,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-03-02",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1043,
+   "rows_negative_clipped": 649,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-03-03",
+   "rows_total": 49944,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1138,
+   "rows_negative_clipped": 604,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-03-04",
+   "rows_total": 50448,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1540,
+   "rows_negative_clipped": 416,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-03-05",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1546,
+   "rows_negative_clipped": 513,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-03-06",
+   "rows_total": 50496,
+   "rows_kept_pollutants": 32184,
+   "rows_invalid": 1645,
+   "rows_negative_clipped": 482,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-03-07",
+   "rows_total": 50712,
+   "rows_kept_pollutants": 32376,
+   "rows_invalid": 1528,
+   "rows_negative_clipped": 502,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-03-08",
+   "rows_total": 50712,
+   "rows_kept_pollutants": 32376,
+   "rows_invalid": 1180,
+   "rows_negative_clipped": 335,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1321
+  },
+  {
+   "date": "2024-03-09",
+   "rows_total": 50520,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1039,
+   "rows_negative_clipped": 609,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-03-10",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1149,
+   "rows_negative_clipped": 540,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-03-11",
+   "rows_total": 50496,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1342,
+   "rows_negative_clipped": 465,
+   "rows_duplicate_hours": 10,
+   "station_pollutant_days": 1315
+  },
+  {
+   "date": "2024-03-12",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1320,
+   "rows_negative_clipped": 491,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-03-13",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1261,
+   "rows_negative_clipped": 626,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1316
+  },
+  {
+   "date": "2024-03-14",
+   "rows_total": 50592,
+   "rows_kept_pollutants": 32304,
+   "rows_invalid": 1210,
+   "rows_negative_clipped": 502,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1316
+  },
+  {
+   "date": "2024-03-15",
+   "rows_total": 50712,
+   "rows_kept_pollutants": 32376,
+   "rows_invalid": 1083,
+   "rows_negative_clipped": 516,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1326
+  },
+  {
+   "date": "2024-03-16",
+   "rows_total": 50592,
+   "rows_kept_pollutants": 32304,
+   "rows_invalid": 898,
+   "rows_negative_clipped": 605,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1317
+  },
+  {
+   "date": "2024-03-17",
+   "rows_total": 50520,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 892,
+   "rows_negative_clipped": 563,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1315
+  },
+  {
+   "date": "2024-03-18",
+   "rows_total": 50496,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1193,
+   "rows_negative_clipped": 533,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1318
+  },
+  {
+   "date": "2024-03-19",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 1246,
+   "rows_negative_clipped": 483,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1319
+  },
+  {
+   "date": "2024-03-20",
+   "rows_total": 50424,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1164,
+   "rows_negative_clipped": 454,
+   "rows_duplicate_hours": 24,
+   "station_pollutant_days": 1311
+  },
+  {
+   "date": "2024-03-21",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1103,
+   "rows_negative_clipped": 445,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-03-22",
+   "rows_total": 50496,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1024,
+   "rows_negative_clipped": 519,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1317
+  },
+  {
+   "date": "2024-03-23",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 32160,
+   "rows_invalid": 849,
+   "rows_negative_clipped": 786,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1312
+  },
+  {
+   "date": "2024-03-24",
+   "rows_total": 50256,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 816,
+   "rows_negative_clipped": 793,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-03-25",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 32160,
+   "rows_invalid": 1151,
+   "rows_negative_clipped": 512,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1312
+  },
+  {
+   "date": "2024-03-26",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1382,
+   "rows_negative_clipped": 571,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-03-27",
+   "rows_total": 50520,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 1449,
+   "rows_negative_clipped": 721,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-03-28",
+   "rows_total": 50520,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 1331,
+   "rows_negative_clipped": 662,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-03-29",
+   "rows_total": 50424,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1147,
+   "rows_negative_clipped": 591,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1312
+  },
+  {
+   "date": "2024-03-30",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1110,
+   "rows_negative_clipped": 700,
+   "rows_duplicate_hours": 43,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-03-31",
+   "rows_total": 49680,
+   "rows_kept_pollutants": 31728,
+   "rows_invalid": 1120,
+   "rows_negative_clipped": 676,
+   "rows_duplicate_hours": 47,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2024-04-01",
+   "rows_total": 49728,
+   "rows_kept_pollutants": 31776,
+   "rows_invalid": 1359,
+   "rows_negative_clipped": 854,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1285
+  },
+  {
+   "date": "2024-04-02",
+   "rows_total": 50424,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1709,
+   "rows_negative_clipped": 590,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-04-03",
+   "rows_total": 50448,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1413,
+   "rows_negative_clipped": 618,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-04-04",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1279,
+   "rows_negative_clipped": 628,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-04-05",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1199,
+   "rows_negative_clipped": 489,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-04-06",
+   "rows_total": 50448,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1171,
+   "rows_negative_clipped": 414,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-04-07",
+   "rows_total": 50352,
+   "rows_kept_pollutants": 32160,
+   "rows_invalid": 1299,
+   "rows_negative_clipped": 449,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-04-08",
+   "rows_total": 50448,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1487,
+   "rows_negative_clipped": 526,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1308
+  },
+  {
+   "date": "2024-04-09",
+   "rows_total": 50376,
+   "rows_kept_pollutants": 32184,
+   "rows_invalid": 1366,
+   "rows_negative_clipped": 751,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-04-10",
+   "rows_total": 50496,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1506,
+   "rows_negative_clipped": 597,
+   "rows_duplicate_hours": 47,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-04-11",
+   "rows_total": 50280,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1276,
+   "rows_negative_clipped": 568,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1308
+  },
+  {
+   "date": "2024-04-12",
+   "rows_total": 50280,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1116,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1311
+  },
+  {
+   "date": "2024-04-13",
+   "rows_total": 50328,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1031,
+   "rows_negative_clipped": 418,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-04-14",
+   "rows_total": 50328,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1087,
+   "rows_negative_clipped": 451,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-04-15",
+   "rows_total": 50496,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1513,
+   "rows_negative_clipped": 497,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1308
+  },
+  {
+   "date": "2024-04-16",
+   "rows_total": 50568,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 1406,
+   "rows_negative_clipped": 575,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1312
+  },
+  {
+   "date": "2024-04-17",
+   "rows_total": 50568,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 1384,
+   "rows_negative_clipped": 502,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-04-18",
+   "rows_total": 50448,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1221,
+   "rows_negative_clipped": 496,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1314
+  },
+  {
+   "date": "2024-04-19",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 994,
+   "rows_negative_clipped": 536,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1320
+  },
+  {
+   "date": "2024-04-20",
+   "rows_total": 50568,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 987,
+   "rows_negative_clipped": 538,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1318
+  },
+  {
+   "date": "2024-04-21",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 866,
+   "rows_negative_clipped": 623,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1312
+  },
+  {
+   "date": "2024-04-22",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1207,
+   "rows_negative_clipped": 472,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1322
+  },
+  {
+   "date": "2024-04-23",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1332,
+   "rows_negative_clipped": 451,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1318
+  },
+  {
+   "date": "2024-04-24",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32184,
+   "rows_invalid": 1337,
+   "rows_negative_clipped": 343,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-04-25",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1289,
+   "rows_negative_clipped": 427,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1315
+  },
+  {
+   "date": "2024-04-26",
+   "rows_total": 50304,
+   "rows_kept_pollutants": 32112,
+   "rows_invalid": 1120,
+   "rows_negative_clipped": 463,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1315
+  },
+  {
+   "date": "2024-04-27",
+   "rows_total": 50304,
+   "rows_kept_pollutants": 32112,
+   "rows_invalid": 1376,
+   "rows_negative_clipped": 504,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1306
+  },
+  {
+   "date": "2024-04-28",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1174,
+   "rows_negative_clipped": 655,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-04-29",
+   "rows_total": 50448,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1271,
+   "rows_negative_clipped": 417,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1313
+  },
+  {
+   "date": "2024-04-30",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1200,
+   "rows_negative_clipped": 410,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1317
+  },
+  {
+   "date": "2024-05-01",
+   "rows_total": 50472,
+   "rows_kept_pollutants": 32232,
+   "rows_invalid": 1085,
+   "rows_negative_clipped": 518,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-05-02",
+   "rows_total": 50568,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 1192,
+   "rows_negative_clipped": 804,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1317
+  },
+  {
+   "date": "2024-05-03",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1072,
+   "rows_negative_clipped": 546,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1319
+  },
+  {
+   "date": "2024-05-04",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 949,
+   "rows_negative_clipped": 585,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1315
+  },
+  {
+   "date": "2024-05-05",
+   "rows_total": 50376,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 950,
+   "rows_negative_clipped": 650,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1308
+  },
+  {
+   "date": "2024-05-06",
+   "rows_total": 50544,
+   "rows_kept_pollutants": 32256,
+   "rows_invalid": 1315,
+   "rows_negative_clipped": 559,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1318
+  },
+  {
+   "date": "2024-05-07",
+   "rows_total": 50568,
+   "rows_kept_pollutants": 32280,
+   "rows_invalid": 1163,
+   "rows_negative_clipped": 486,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1317
+  },
+  {
+   "date": "2024-05-08",
+   "rows_total": 50328,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 808,
+   "rows_negative_clipped": 482,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-05-09",
+   "rows_total": 50328,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 912,
+   "rows_negative_clipped": 329,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1311
+  },
+  {
+   "date": "2024-05-10",
+   "rows_total": 50280,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 937,
+   "rows_negative_clipped": 272,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-05-11",
+   "rows_total": 50280,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 975,
+   "rows_negative_clipped": 216,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-05-12",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 949,
+   "rows_negative_clipped": 245,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-05-13",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1232,
+   "rows_negative_clipped": 399,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1308
+  },
+  {
+   "date": "2024-05-14",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1444,
+   "rows_negative_clipped": 527,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-05-15",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1533,
+   "rows_negative_clipped": 530,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-05-16",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1445,
+   "rows_negative_clipped": 535,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-05-17",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1240,
+   "rows_negative_clipped": 499,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-05-18",
+   "rows_total": 50280,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1230,
+   "rows_negative_clipped": 454,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-05-19",
+   "rows_total": 50160,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1264,
+   "rows_negative_clipped": 472,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-05-20",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1393,
+   "rows_negative_clipped": 488,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1286
+  },
+  {
+   "date": "2024-05-21",
+   "rows_total": 50304,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1573,
+   "rows_negative_clipped": 538,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-05-22",
+   "rows_total": 50328,
+   "rows_kept_pollutants": 32160,
+   "rows_invalid": 1573,
+   "rows_negative_clipped": 516,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-05-23",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32112,
+   "rows_invalid": 1423,
+   "rows_negative_clipped": 535,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-05-24",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1463,
+   "rows_negative_clipped": 371,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-05-25",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1169,
+   "rows_negative_clipped": 358,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-05-26",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1239,
+   "rows_negative_clipped": 447,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-05-27",
+   "rows_total": 50304,
+   "rows_kept_pollutants": 32160,
+   "rows_invalid": 1650,
+   "rows_negative_clipped": 449,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-05-28",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1535,
+   "rows_negative_clipped": 523,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-05-29",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1489,
+   "rows_negative_clipped": 602,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-05-30",
+   "rows_total": 50400,
+   "rows_kept_pollutants": 32208,
+   "rows_invalid": 1313,
+   "rows_negative_clipped": 598,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1306
+  },
+  {
+   "date": "2024-05-31",
+   "rows_total": 50328,
+   "rows_kept_pollutants": 32184,
+   "rows_invalid": 1193,
+   "rows_negative_clipped": 569,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1311
+  },
+  {
+   "date": "2024-06-01",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32112,
+   "rows_invalid": 1055,
+   "rows_negative_clipped": 517,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1306
+  },
+  {
+   "date": "2024-06-02",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1036,
+   "rows_negative_clipped": 474,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-06-03",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1316,
+   "rows_negative_clipped": 344,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-06-04",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1282,
+   "rows_negative_clipped": 268,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-06-05",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1367,
+   "rows_negative_clipped": 338,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-06-06",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1197,
+   "rows_negative_clipped": 231,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-06-07",
+   "rows_total": 50280,
+   "rows_kept_pollutants": 32136,
+   "rows_invalid": 1173,
+   "rows_negative_clipped": 208,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1311
+  },
+  {
+   "date": "2024-06-08",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1077,
+   "rows_negative_clipped": 294,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-06-09",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1047,
+   "rows_negative_clipped": 348,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-06-10",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1336,
+   "rows_negative_clipped": 358,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-06-11",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1459,
+   "rows_negative_clipped": 396,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-06-12",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1439,
+   "rows_negative_clipped": 393,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-06-13",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1416,
+   "rows_negative_clipped": 294,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-06-14",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1306,
+   "rows_negative_clipped": 459,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-06-15",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 975,
+   "rows_negative_clipped": 623,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-06-16",
+   "rows_total": 49872,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 989,
+   "rows_negative_clipped": 626,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-06-17",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1257,
+   "rows_negative_clipped": 584,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-06-18",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1320,
+   "rows_negative_clipped": 426,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-06-19",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1263,
+   "rows_negative_clipped": 440,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-06-20",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1315,
+   "rows_negative_clipped": 401,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-06-21",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1171,
+   "rows_negative_clipped": 416,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-06-22",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1022,
+   "rows_negative_clipped": 575,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-06-23",
+   "rows_total": 49872,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 1064,
+   "rows_negative_clipped": 528,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-06-24",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1413,
+   "rows_negative_clipped": 289,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-06-25",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1342,
+   "rows_negative_clipped": 288,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-06-26",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1664,
+   "rows_negative_clipped": 314,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-06-27",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1677,
+   "rows_negative_clipped": 461,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1288
+  },
+  {
+   "date": "2024-06-28",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1404,
+   "rows_negative_clipped": 401,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-06-29",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1373,
+   "rows_negative_clipped": 318,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-06-30",
+   "rows_total": 49872,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1455,
+   "rows_negative_clipped": 457,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1279
+  },
+  {
+   "date": "2024-07-01",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 2099,
+   "rows_negative_clipped": 468,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1288
+  },
+  {
+   "date": "2024-07-02",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1723,
+   "rows_negative_clipped": 353,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-07-03",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1489,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-07-04",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1330,
+   "rows_negative_clipped": 601,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-07-05",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1071,
+   "rows_negative_clipped": 489,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-07-06",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 982,
+   "rows_negative_clipped": 626,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-07-07",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1041,
+   "rows_negative_clipped": 536,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-07-08",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1373,
+   "rows_negative_clipped": 393,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-07-09",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1411,
+   "rows_negative_clipped": 376,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-07-10",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1452,
+   "rows_negative_clipped": 506,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-07-11",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1294,
+   "rows_negative_clipped": 420,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-07-12",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1242,
+   "rows_negative_clipped": 462,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-07-13",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1017,
+   "rows_negative_clipped": 434,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-07-14",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1069,
+   "rows_negative_clipped": 354,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-07-15",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1367,
+   "rows_negative_clipped": 427,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-07-16",
+   "rows_total": 50256,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1296,
+   "rows_negative_clipped": 523,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-07-17",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1169,
+   "rows_negative_clipped": 427,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-07-18",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1123,
+   "rows_negative_clipped": 331,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1306
+  },
+  {
+   "date": "2024-07-19",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1176,
+   "rows_negative_clipped": 296,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-07-20",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1178,
+   "rows_negative_clipped": 429,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-07-21",
+   "rows_total": 49824,
+   "rows_kept_pollutants": 31800,
+   "rows_invalid": 1272,
+   "rows_negative_clipped": 704,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1282
+  },
+  {
+   "date": "2024-07-22",
+   "rows_total": 49896,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 1411,
+   "rows_negative_clipped": 456,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-07-23",
+   "rows_total": 49967,
+   "rows_kept_pollutants": 31919,
+   "rows_invalid": 1493,
+   "rows_negative_clipped": 573,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-07-24",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1576,
+   "rows_negative_clipped": 499,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-07-25",
+   "rows_total": 50112,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1419,
+   "rows_negative_clipped": 416,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-07-26",
+   "rows_total": 50124,
+   "rows_kept_pollutants": 31988,
+   "rows_invalid": 1229,
+   "rows_negative_clipped": 501,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-07-27",
+   "rows_total": 49848,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1064,
+   "rows_negative_clipped": 601,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-07-28",
+   "rows_total": 49776,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1269,
+   "rows_negative_clipped": 492,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1288
+  },
+  {
+   "date": "2024-07-29",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1696,
+   "rows_negative_clipped": 387,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-07-30",
+   "rows_total": 50207,
+   "rows_kept_pollutants": 32063,
+   "rows_invalid": 1873,
+   "rows_negative_clipped": 431,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-07-31",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1977,
+   "rows_negative_clipped": 402,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-08-01",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1754,
+   "rows_negative_clipped": 439,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-08-02",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1413,
+   "rows_negative_clipped": 493,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-08-03",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1165,
+   "rows_negative_clipped": 526,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-08-04",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1187,
+   "rows_negative_clipped": 586,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-08-05",
+   "rows_total": 50109,
+   "rows_kept_pollutants": 31965,
+   "rows_invalid": 1459,
+   "rows_negative_clipped": 443,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-08-06",
+   "rows_total": 50112,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1366,
+   "rows_negative_clipped": 409,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-08-07",
+   "rows_total": 50062,
+   "rows_kept_pollutants": 31966,
+   "rows_invalid": 1310,
+   "rows_negative_clipped": 422,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-08-08",
+   "rows_total": 50160,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1278,
+   "rows_negative_clipped": 383,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1309
+  },
+  {
+   "date": "2024-08-09",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1203,
+   "rows_negative_clipped": 563,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-08-10",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1085,
+   "rows_negative_clipped": 435,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-08-11",
+   "rows_total": 49704,
+   "rows_kept_pollutants": 31752,
+   "rows_invalid": 1119,
+   "rows_negative_clipped": 353,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-08-12",
+   "rows_total": 50203,
+   "rows_kept_pollutants": 32061,
+   "rows_invalid": 1602,
+   "rows_negative_clipped": 420,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-08-13",
+   "rows_total": 50207,
+   "rows_kept_pollutants": 32063,
+   "rows_invalid": 1432,
+   "rows_negative_clipped": 451,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-08-14",
+   "rows_total": 50183,
+   "rows_kept_pollutants": 32039,
+   "rows_invalid": 1270,
+   "rows_negative_clipped": 550,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-08-15",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1231,
+   "rows_negative_clipped": 534,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-08-16",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1386,
+   "rows_negative_clipped": 614,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-08-17",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1264,
+   "rows_negative_clipped": 579,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1285
+  },
+  {
+   "date": "2024-08-18",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1361,
+   "rows_negative_clipped": 605,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1280
+  },
+  {
+   "date": "2024-08-19",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 1539,
+   "rows_negative_clipped": 301,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-08-20",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1355,
+   "rows_negative_clipped": 407,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-08-21",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1376,
+   "rows_negative_clipped": 406,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-08-22",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1379,
+   "rows_negative_clipped": 394,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-08-23",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1168,
+   "rows_negative_clipped": 501,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-08-24",
+   "rows_total": 49848,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 961,
+   "rows_negative_clipped": 476,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-08-25",
+   "rows_total": 49776,
+   "rows_kept_pollutants": 31752,
+   "rows_invalid": 983,
+   "rows_negative_clipped": 465,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-08-26",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1352,
+   "rows_negative_clipped": 343,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-08-27",
+   "rows_total": 49978,
+   "rows_kept_pollutants": 31882,
+   "rows_invalid": 1328,
+   "rows_negative_clipped": 266,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-08-28",
+   "rows_total": 49989,
+   "rows_kept_pollutants": 31893,
+   "rows_invalid": 1611,
+   "rows_negative_clipped": 352,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-08-29",
+   "rows_total": 49872,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1404,
+   "rows_negative_clipped": 387,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-08-30",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1150,
+   "rows_negative_clipped": 323,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-08-31",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 889,
+   "rows_negative_clipped": 299,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-09-01",
+   "rows_total": 49704,
+   "rows_kept_pollutants": 31704,
+   "rows_invalid": 964,
+   "rows_negative_clipped": 401,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-09-02",
+   "rows_total": 49704,
+   "rows_kept_pollutants": 31704,
+   "rows_invalid": 1315,
+   "rows_negative_clipped": 505,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-09-03",
+   "rows_total": 49944,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1364,
+   "rows_negative_clipped": 530,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-09-04",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1376,
+   "rows_negative_clipped": 509,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-09-05",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1241,
+   "rows_negative_clipped": 620,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-09-06",
+   "rows_total": 49967,
+   "rows_kept_pollutants": 31871,
+   "rows_invalid": 1166,
+   "rows_negative_clipped": 627,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-09-07",
+   "rows_total": 49728,
+   "rows_kept_pollutants": 31728,
+   "rows_invalid": 854,
+   "rows_negative_clipped": 545,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-09-08",
+   "rows_total": 49584,
+   "rows_kept_pollutants": 31632,
+   "rows_invalid": 1002,
+   "rows_negative_clipped": 723,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-09-09",
+   "rows_total": 49896,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1373,
+   "rows_negative_clipped": 609,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-09-10",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 1370,
+   "rows_negative_clipped": 576,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-09-11",
+   "rows_total": 49848,
+   "rows_kept_pollutants": 31800,
+   "rows_invalid": 1278,
+   "rows_negative_clipped": 582,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-09-12",
+   "rows_total": 49896,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1120,
+   "rows_negative_clipped": 581,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-09-13",
+   "rows_total": 50112,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1057,
+   "rows_negative_clipped": 566,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1310
+  },
+  {
+   "date": "2024-09-14",
+   "rows_total": 49872,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 814,
+   "rows_negative_clipped": 524,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-09-15",
+   "rows_total": 49896,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 886,
+   "rows_negative_clipped": 510,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-09-16",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1203,
+   "rows_negative_clipped": 378,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-09-17",
+   "rows_total": 50160,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1246,
+   "rows_negative_clipped": 385,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-09-18",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1186,
+   "rows_negative_clipped": 447,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-09-19",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1217,
+   "rows_negative_clipped": 439,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-09-20",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1169,
+   "rows_negative_clipped": 430,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-09-21",
+   "rows_total": 49848,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1013,
+   "rows_negative_clipped": 421,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-09-22",
+   "rows_total": 49776,
+   "rows_kept_pollutants": 31752,
+   "rows_invalid": 1034,
+   "rows_negative_clipped": 516,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1286
+  },
+  {
+   "date": "2024-09-23",
+   "rows_total": 49896,
+   "rows_kept_pollutants": 31872,
+   "rows_invalid": 1394,
+   "rows_negative_clipped": 550,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-09-24",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1312,
+   "rows_negative_clipped": 595,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-09-25",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1343,
+   "rows_negative_clipped": 575,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-09-26",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1501,
+   "rows_negative_clipped": 960,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-09-27",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1240,
+   "rows_negative_clipped": 720,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1305
+  },
+  {
+   "date": "2024-09-28",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 985,
+   "rows_negative_clipped": 744,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-09-29",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1102,
+   "rows_negative_clipped": 574,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-09-30",
+   "rows_total": 50064,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1409,
+   "rows_negative_clipped": 649,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-10-01",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1370,
+   "rows_negative_clipped": 626,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-10-02",
+   "rows_total": 50049,
+   "rows_kept_pollutants": 31979,
+   "rows_invalid": 1373,
+   "rows_negative_clipped": 554,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-10-03",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1396,
+   "rows_negative_clipped": 540,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-10-04",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1170,
+   "rows_negative_clipped": 482,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-10-05",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1088,
+   "rows_negative_clipped": 595,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-10-06",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1095,
+   "rows_negative_clipped": 680,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-10-07",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1320,
+   "rows_negative_clipped": 623,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-10-08",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1475,
+   "rows_negative_clipped": 627,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-10-09",
+   "rows_total": 49944,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1631,
+   "rows_negative_clipped": 748,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-10-10",
+   "rows_total": 49919,
+   "rows_kept_pollutants": 31871,
+   "rows_invalid": 1435,
+   "rows_negative_clipped": 577,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-10-11",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1150,
+   "rows_negative_clipped": 421,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-10-12",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 915,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-10-13",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 987,
+   "rows_negative_clipped": 552,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-10-14",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1385,
+   "rows_negative_clipped": 466,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-10-15",
+   "rows_total": 50124,
+   "rows_kept_pollutants": 31986,
+   "rows_invalid": 1362,
+   "rows_negative_clipped": 474,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-10-16",
+   "rows_total": 50037,
+   "rows_kept_pollutants": 31941,
+   "rows_invalid": 1456,
+   "rows_negative_clipped": 469,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-10-17",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1573,
+   "rows_negative_clipped": 582,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-10-18",
+   "rows_total": 49929,
+   "rows_kept_pollutants": 31873,
+   "rows_invalid": 1526,
+   "rows_negative_clipped": 564,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-10-19",
+   "rows_total": 49560,
+   "rows_kept_pollutants": 31656,
+   "rows_invalid": 1241,
+   "rows_negative_clipped": 512,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1274
+  },
+  {
+   "date": "2024-10-20",
+   "rows_total": 49800,
+   "rows_kept_pollutants": 31800,
+   "rows_invalid": 1393,
+   "rows_negative_clipped": 510,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1279
+  },
+  {
+   "date": "2024-10-21",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1686,
+   "rows_negative_clipped": 517,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-10-22",
+   "rows_total": 50103,
+   "rows_kept_pollutants": 31959,
+   "rows_invalid": 1617,
+   "rows_negative_clipped": 595,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-10-23",
+   "rows_total": 49872,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1448,
+   "rows_negative_clipped": 419,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1286
+  },
+  {
+   "date": "2024-10-24",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1638,
+   "rows_negative_clipped": 403,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-10-25",
+   "rows_total": 49944,
+   "rows_kept_pollutants": 31896,
+   "rows_invalid": 1501,
+   "rows_negative_clipped": 550,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-10-26",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1102,
+   "rows_negative_clipped": 612,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-10-27",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1021,
+   "rows_negative_clipped": 629,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-10-28",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1246,
+   "rows_negative_clipped": 549,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-10-29",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1365,
+   "rows_negative_clipped": 583,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-10-30",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1430,
+   "rows_negative_clipped": 524,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-10-31",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1262,
+   "rows_negative_clipped": 467,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-11-01",
+   "rows_total": 49680,
+   "rows_kept_pollutants": 31728,
+   "rows_invalid": 1029,
+   "rows_negative_clipped": 454,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1288
+  },
+  {
+   "date": "2024-11-02",
+   "rows_total": 49608,
+   "rows_kept_pollutants": 31704,
+   "rows_invalid": 1029,
+   "rows_negative_clipped": 384,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1285
+  },
+  {
+   "date": "2024-11-03",
+   "rows_total": 49488,
+   "rows_kept_pollutants": 31632,
+   "rows_invalid": 1054,
+   "rows_negative_clipped": 443,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1280
+  },
+  {
+   "date": "2024-11-04",
+   "rows_total": 49992,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1501,
+   "rows_negative_clipped": 488,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-11-05",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1458,
+   "rows_negative_clipped": 554,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-11-06",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1390,
+   "rows_negative_clipped": 552,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-11-07",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1230,
+   "rows_negative_clipped": 469,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1306
+  },
+  {
+   "date": "2024-11-08",
+   "rows_total": 50212,
+   "rows_kept_pollutants": 32068,
+   "rows_invalid": 1128,
+   "rows_negative_clipped": 416,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1307
+  },
+  {
+   "date": "2024-11-09",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1017,
+   "rows_negative_clipped": 445,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-11-10",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1045,
+   "rows_negative_clipped": 530,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-11-11",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1270,
+   "rows_negative_clipped": 397,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-11-12",
+   "rows_total": 50088,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1465,
+   "rows_negative_clipped": 365,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1302
+  },
+  {
+   "date": "2024-11-13",
+   "rows_total": 50016,
+   "rows_kept_pollutants": 31968,
+   "rows_invalid": 1515,
+   "rows_negative_clipped": 424,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-11-14",
+   "rows_total": 50160,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1564,
+   "rows_negative_clipped": 427,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-11-15",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1419,
+   "rows_negative_clipped": 470,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-11-16",
+   "rows_total": 50208,
+   "rows_kept_pollutants": 32064,
+   "rows_invalid": 1253,
+   "rows_negative_clipped": 503,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-11-17",
+   "rows_total": 50160,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1248,
+   "rows_negative_clipped": 456,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-11-18",
+   "rows_total": 50274,
+   "rows_kept_pollutants": 32106,
+   "rows_invalid": 1551,
+   "rows_negative_clipped": 449,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-11-19",
+   "rows_total": 50155,
+   "rows_kept_pollutants": 32011,
+   "rows_invalid": 1532,
+   "rows_negative_clipped": 805,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-11-20",
+   "rows_total": 50280,
+   "rows_kept_pollutants": 32088,
+   "rows_invalid": 1735,
+   "rows_negative_clipped": 461,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-11-21",
+   "rows_total": 50184,
+   "rows_kept_pollutants": 32016,
+   "rows_invalid": 1726,
+   "rows_negative_clipped": 405,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-11-22",
+   "rows_total": 49920,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1512,
+   "rows_negative_clipped": 409,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-11-23",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1317,
+   "rows_negative_clipped": 507,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-11-24",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1169,
+   "rows_negative_clipped": 647,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-11-25",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 32040,
+   "rows_invalid": 1506,
+   "rows_negative_clipped": 527,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-11-26",
+   "rows_total": 50226,
+   "rows_kept_pollutants": 32034,
+   "rows_invalid": 1430,
+   "rows_negative_clipped": 410,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1308
+  },
+  {
+   "date": "2024-11-27",
+   "rows_total": 49836,
+   "rows_kept_pollutants": 31752,
+   "rows_invalid": 1190,
+   "rows_negative_clipped": 422,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-11-28",
+   "rows_total": 50286,
+   "rows_kept_pollutants": 32046,
+   "rows_invalid": 1282,
+   "rows_negative_clipped": 400,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1303
+  },
+  {
+   "date": "2024-11-29",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1029,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1304
+  },
+  {
+   "date": "2024-11-30",
+   "rows_total": 50232,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1067,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-12-01",
+   "rows_total": 50112,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1165,
+   "rows_negative_clipped": 504,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-12-02",
+   "rows_total": 49988,
+   "rows_kept_pollutants": 31870,
+   "rows_invalid": 1430,
+   "rows_negative_clipped": 444,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-12-03",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1654,
+   "rows_negative_clipped": 383,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-12-04",
+   "rows_total": 50136,
+   "rows_kept_pollutants": 31992,
+   "rows_invalid": 1580,
+   "rows_negative_clipped": 439,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-12-05",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1381,
+   "rows_negative_clipped": 471,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-12-06",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1181,
+   "rows_negative_clipped": 369,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1301
+  },
+  {
+   "date": "2024-12-07",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1045,
+   "rows_negative_clipped": 506,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1296
+  },
+  {
+   "date": "2024-12-08",
+   "rows_total": 49776,
+   "rows_kept_pollutants": 31776,
+   "rows_invalid": 1103,
+   "rows_negative_clipped": 480,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2024-12-09",
+   "rows_total": 50040,
+   "rows_kept_pollutants": 31944,
+   "rows_invalid": 1550,
+   "rows_negative_clipped": 328,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-12-10",
+   "rows_total": 49862,
+   "rows_kept_pollutants": 31862,
+   "rows_invalid": 1576,
+   "rows_negative_clipped": 343,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-12-11",
+   "rows_total": 49851,
+   "rows_kept_pollutants": 31851,
+   "rows_invalid": 1522,
+   "rows_negative_clipped": 404,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-12-12",
+   "rows_total": 49824,
+   "rows_kept_pollutants": 31824,
+   "rows_invalid": 1197,
+   "rows_negative_clipped": 428,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2024-12-13",
+   "rows_total": 49848,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1133,
+   "rows_negative_clipped": 458,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1299
+  },
+  {
+   "date": "2024-12-14",
+   "rows_total": 49506,
+   "rows_kept_pollutants": 31624,
+   "rows_invalid": 840,
+   "rows_negative_clipped": 361,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-12-15",
+   "rows_total": 49416,
+   "rows_kept_pollutants": 31584,
+   "rows_invalid": 760,
+   "rows_negative_clipped": 420,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2024-12-16",
+   "rows_total": 49776,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1387,
+   "rows_negative_clipped": 489,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1298
+  },
+  {
+   "date": "2024-12-17",
+   "rows_total": 49464,
+   "rows_kept_pollutants": 31584,
+   "rows_invalid": 1304,
+   "rows_negative_clipped": 418,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1285
+  },
+  {
+   "date": "2024-12-18",
+   "rows_total": 49464,
+   "rows_kept_pollutants": 31584,
+   "rows_invalid": 1167,
+   "rows_negative_clipped": 421,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1293
+  },
+  {
+   "date": "2024-12-19",
+   "rows_total": 49440,
+   "rows_kept_pollutants": 31584,
+   "rows_invalid": 1132,
+   "rows_negative_clipped": 325,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2024-12-20",
+   "rows_total": 49704,
+   "rows_kept_pollutants": 31728,
+   "rows_invalid": 1003,
+   "rows_negative_clipped": 290,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1295
+  },
+  {
+   "date": "2024-12-21",
+   "rows_total": 49464,
+   "rows_kept_pollutants": 31584,
+   "rows_invalid": 826,
+   "rows_negative_clipped": 335,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-12-22",
+   "rows_total": 49368,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 906,
+   "rows_negative_clipped": 476,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2024-12-23",
+   "rows_total": 49668,
+   "rows_kept_pollutants": 31722,
+   "rows_invalid": 1187,
+   "rows_negative_clipped": 354,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1300
+  },
+  {
+   "date": "2024-12-24",
+   "rows_total": 49656,
+   "rows_kept_pollutants": 31728,
+   "rows_invalid": 1132,
+   "rows_negative_clipped": 395,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1297
+  },
+  {
+   "date": "2024-12-25",
+   "rows_total": 49392,
+   "rows_kept_pollutants": 31560,
+   "rows_invalid": 1001,
+   "rows_negative_clipped": 468,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1281
+  },
+  {
+   "date": "2024-12-26",
+   "rows_total": 49656,
+   "rows_kept_pollutants": 31728,
+   "rows_invalid": 1175,
+   "rows_negative_clipped": 365,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-12-27",
+   "rows_total": 49608,
+   "rows_kept_pollutants": 31680,
+   "rows_invalid": 916,
+   "rows_negative_clipped": 374,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2024-12-28",
+   "rows_total": 49560,
+   "rows_kept_pollutants": 31632,
+   "rows_invalid": 940,
+   "rows_negative_clipped": 428,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2024-12-29",
+   "rows_total": 49560,
+   "rows_kept_pollutants": 31632,
+   "rows_invalid": 1074,
+   "rows_negative_clipped": 459,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1283
+  },
+  {
+   "date": "2024-12-30",
+   "rows_total": 49566,
+   "rows_kept_pollutants": 31638,
+   "rows_invalid": 1315,
+   "rows_negative_clipped": 481,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1286
+  },
+  {
+   "date": "2024-12-31",
+   "rows_total": 49311,
+   "rows_kept_pollutants": 31479,
+   "rows_invalid": 1118,
+   "rows_negative_clipped": 415,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1282
+  },
+  {
+   "date": "2025-01-01",
+   "rows_total": 49968,
+   "rows_kept_pollutants": 31920,
+   "rows_invalid": 1323,
+   "rows_negative_clipped": 385,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-01-02",
+   "rows_total": 49943,
+   "rows_kept_pollutants": 31943,
+   "rows_invalid": 1361,
+   "rows_negative_clipped": 347,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2025-01-03",
+   "rows_total": 49785,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 1081,
+   "rows_negative_clipped": 339,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2025-01-04",
+   "rows_total": 49776,
+   "rows_kept_pollutants": 31848,
+   "rows_invalid": 977,
+   "rows_negative_clipped": 401,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2025-01-05",
+   "rows_total": 49728,
+   "rows_kept_pollutants": 31800,
+   "rows_invalid": 1163,
+   "rows_negative_clipped": 398,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1288
+  },
+  {
+   "date": "2025-01-06",
+   "rows_total": 49955,
+   "rows_kept_pollutants": 31985,
+   "rows_invalid": 1836,
+   "rows_negative_clipped": 448,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2025-01-07",
+   "rows_total": 49503,
+   "rows_kept_pollutants": 31719,
+   "rows_invalid": 1546,
+   "rows_negative_clipped": 453,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1282
+  },
+  {
+   "date": "2025-01-08",
+   "rows_total": 49568,
+   "rows_kept_pollutants": 31784,
+   "rows_invalid": 1517,
+   "rows_negative_clipped": 493,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2025-01-09",
+   "rows_total": 49534,
+   "rows_kept_pollutants": 31750,
+   "rows_invalid": 1280,
+   "rows_negative_clipped": 528,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2025-01-10",
+   "rows_total": 49555,
+   "rows_kept_pollutants": 31723,
+   "rows_invalid": 1148,
+   "rows_negative_clipped": 458,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2025-01-11",
+   "rows_total": 49332,
+   "rows_kept_pollutants": 31572,
+   "rows_invalid": 839,
+   "rows_negative_clipped": 457,
+   "rows_duplicate_hours": 44,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-01-12",
+   "rows_total": 49200,
+   "rows_kept_pollutants": 31464,
+   "rows_invalid": 846,
+   "rows_negative_clipped": 517,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1281
+  },
+  {
+   "date": "2025-01-13",
+   "rows_total": 49414,
+   "rows_kept_pollutants": 31630,
+   "rows_invalid": 1140,
+   "rows_negative_clipped": 381,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2025-01-14",
+   "rows_total": 49296,
+   "rows_kept_pollutants": 31512,
+   "rows_invalid": 1143,
+   "rows_negative_clipped": 364,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1283
+  },
+  {
+   "date": "2025-01-15",
+   "rows_total": 49511,
+   "rows_kept_pollutants": 31698,
+   "rows_invalid": 1427,
+   "rows_negative_clipped": 421,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1282
+  },
+  {
+   "date": "2025-01-16",
+   "rows_total": 49369,
+   "rows_kept_pollutants": 31585,
+   "rows_invalid": 1320,
+   "rows_negative_clipped": 363,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-01-17",
+   "rows_total": 49368,
+   "rows_kept_pollutants": 31560,
+   "rows_invalid": 1042,
+   "rows_negative_clipped": 404,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2025-01-18",
+   "rows_total": 49248,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 768,
+   "rows_negative_clipped": 367,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1285
+  },
+  {
+   "date": "2025-01-19",
+   "rows_total": 49200,
+   "rows_kept_pollutants": 31440,
+   "rows_invalid": 902,
+   "rows_negative_clipped": 398,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1277
+  },
+  {
+   "date": "2025-01-20",
+   "rows_total": 49344,
+   "rows_kept_pollutants": 31536,
+   "rows_invalid": 1245,
+   "rows_negative_clipped": 386,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2025-01-21",
+   "rows_total": 49085,
+   "rows_kept_pollutants": 31471,
+   "rows_invalid": 1397,
+   "rows_negative_clipped": 550,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1280
+  },
+  {
+   "date": "2025-01-22",
+   "rows_total": 49210,
+   "rows_kept_pollutants": 31498,
+   "rows_invalid": 1573,
+   "rows_negative_clipped": 493,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2025-01-23",
+   "rows_total": 49032,
+   "rows_kept_pollutants": 31368,
+   "rows_invalid": 1402,
+   "rows_negative_clipped": 447,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1271
+  },
+  {
+   "date": "2025-01-24",
+   "rows_total": 48888,
+   "rows_kept_pollutants": 31272,
+   "rows_invalid": 996,
+   "rows_negative_clipped": 405,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1277
+  },
+  {
+   "date": "2025-01-25",
+   "rows_total": 48912,
+   "rows_kept_pollutants": 31320,
+   "rows_invalid": 853,
+   "rows_negative_clipped": 407,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1277
+  },
+  {
+   "date": "2025-01-26",
+   "rows_total": 48720,
+   "rows_kept_pollutants": 31176,
+   "rows_invalid": 855,
+   "rows_negative_clipped": 682,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-01-27",
+   "rows_total": 49074,
+   "rows_kept_pollutants": 31430,
+   "rows_invalid": 1283,
+   "rows_negative_clipped": 580,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1282
+  },
+  {
+   "date": "2025-01-28",
+   "rows_total": 49107,
+   "rows_kept_pollutants": 31473,
+   "rows_invalid": 1255,
+   "rows_negative_clipped": 514,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-01-29",
+   "rows_total": 49093,
+   "rows_kept_pollutants": 31477,
+   "rows_invalid": 1293,
+   "rows_negative_clipped": 407,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1285
+  },
+  {
+   "date": "2025-01-30",
+   "rows_total": 49272,
+   "rows_kept_pollutants": 31608,
+   "rows_invalid": 1069,
+   "rows_negative_clipped": 464,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2025-01-31",
+   "rows_total": 49087,
+   "rows_kept_pollutants": 31495,
+   "rows_invalid": 774,
+   "rows_negative_clipped": 445,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2025-02-01",
+   "rows_total": 49248,
+   "rows_kept_pollutants": 31584,
+   "rows_invalid": 661,
+   "rows_negative_clipped": 517,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1291
+  },
+  {
+   "date": "2025-02-02",
+   "rows_total": 49224,
+   "rows_kept_pollutants": 31560,
+   "rows_invalid": 729,
+   "rows_negative_clipped": 526,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2025-02-03",
+   "rows_total": 49193,
+   "rows_kept_pollutants": 31551,
+   "rows_invalid": 1118,
+   "rows_negative_clipped": 429,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2025-02-04",
+   "rows_total": 49128,
+   "rows_kept_pollutants": 31512,
+   "rows_invalid": 1019,
+   "rows_negative_clipped": 420,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2025-02-05",
+   "rows_total": 49344,
+   "rows_kept_pollutants": 31632,
+   "rows_invalid": 1088,
+   "rows_negative_clipped": 432,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2025-02-06",
+   "rows_total": 49344,
+   "rows_kept_pollutants": 31632,
+   "rows_invalid": 1065,
+   "rows_negative_clipped": 404,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2025-02-07",
+   "rows_total": 49245,
+   "rows_kept_pollutants": 31578,
+   "rows_invalid": 904,
+   "rows_negative_clipped": 443,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1294
+  },
+  {
+   "date": "2025-02-08",
+   "rows_total": 49056,
+   "rows_kept_pollutants": 31416,
+   "rows_invalid": 792,
+   "rows_negative_clipped": 391,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-02-09",
+   "rows_total": 48744,
+   "rows_kept_pollutants": 31200,
+   "rows_invalid": 749,
+   "rows_negative_clipped": 394,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1274
+  },
+  {
+   "date": "2025-02-10",
+   "rows_total": 48984,
+   "rows_kept_pollutants": 31440,
+   "rows_invalid": 1210,
+   "rows_negative_clipped": 404,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-02-11",
+   "rows_total": 49128,
+   "rows_kept_pollutants": 31536,
+   "rows_invalid": 1004,
+   "rows_negative_clipped": 486,
+   "rows_duplicate_hours": 42,
+   "station_pollutant_days": 1292
+  },
+  {
+   "date": "2025-02-12",
+   "rows_total": 49152,
+   "rows_kept_pollutants": 31552,
+   "rows_invalid": 1212,
+   "rows_negative_clipped": 394,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2025-02-13",
+   "rows_total": 48888,
+   "rows_kept_pollutants": 31392,
+   "rows_invalid": 1093,
+   "rows_negative_clipped": 410,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-02-14",
+   "rows_total": 49008,
+   "rows_kept_pollutants": 31464,
+   "rows_invalid": 984,
+   "rows_negative_clipped": 370,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1289
+  },
+  {
+   "date": "2025-02-15",
+   "rows_total": 48744,
+   "rows_kept_pollutants": 31296,
+   "rows_invalid": 610,
+   "rows_negative_clipped": 374,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1280
+  },
+  {
+   "date": "2025-02-16",
+   "rows_total": 48744,
+   "rows_kept_pollutants": 31296,
+   "rows_invalid": 651,
+   "rows_negative_clipped": 345,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1278
+  },
+  {
+   "date": "2025-02-17",
+   "rows_total": 48888,
+   "rows_kept_pollutants": 31392,
+   "rows_invalid": 1013,
+   "rows_negative_clipped": 318,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1287
+  },
+  {
+   "date": "2025-02-18",
+   "rows_total": 48888,
+   "rows_kept_pollutants": 31392,
+   "rows_invalid": 1026,
+   "rows_negative_clipped": 316,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1284
+  },
+  {
+   "date": "2025-02-19",
+   "rows_total": 48888,
+   "rows_kept_pollutants": 31392,
+   "rows_invalid": 1114,
+   "rows_negative_clipped": 278,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1279
+  },
+  {
+   "date": "2025-02-20",
+   "rows_total": 49032,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 1119,
+   "rows_negative_clipped": 275,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1283
+  },
+  {
+   "date": "2025-02-21",
+   "rows_total": 49032,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 870,
+   "rows_negative_clipped": 387,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1290
+  },
+  {
+   "date": "2025-02-22",
+   "rows_total": 49032,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 795,
+   "rows_negative_clipped": 396,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1286
+  },
+  {
+   "date": "2025-02-23",
+   "rows_total": 48648,
+   "rows_kept_pollutants": 31248,
+   "rows_invalid": 846,
+   "rows_negative_clipped": 446,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2025-02-24",
+   "rows_total": 49032,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 1270,
+   "rows_negative_clipped": 320,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1286
+  },
+  {
+   "date": "2025-02-25",
+   "rows_total": 49032,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 1232,
+   "rows_negative_clipped": 372,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1286
+  },
+  {
+   "date": "2025-02-26",
+   "rows_total": 48936,
+   "rows_kept_pollutants": 31464,
+   "rows_invalid": 1790,
+   "rows_negative_clipped": 358,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1278
+  },
+  {
+   "date": "2025-02-27",
+   "rows_total": 48792,
+   "rows_kept_pollutants": 31368,
+   "rows_invalid": 1979,
+   "rows_negative_clipped": 266,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1239
+  },
+  {
+   "date": "2025-02-28",
+   "rows_total": 48696,
+   "rows_kept_pollutants": 31272,
+   "rows_invalid": 1753,
+   "rows_negative_clipped": 270,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1245
+  },
+  {
+   "date": "2025-03-01",
+   "rows_total": 48384,
+   "rows_kept_pollutants": 31080,
+   "rows_invalid": 1525,
+   "rows_negative_clipped": 271,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1235
+  },
+  {
+   "date": "2025-03-02",
+   "rows_total": 48240,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 1502,
+   "rows_negative_clipped": 271,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1232
+  },
+  {
+   "date": "2025-03-03",
+   "rows_total": 48644,
+   "rows_kept_pollutants": 31268,
+   "rows_invalid": 1638,
+   "rows_negative_clipped": 326,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-03-04",
+   "rows_total": 48744,
+   "rows_kept_pollutants": 31320,
+   "rows_invalid": 1177,
+   "rows_negative_clipped": 273,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1277
+  },
+  {
+   "date": "2025-03-05",
+   "rows_total": 48864,
+   "rows_kept_pollutants": 31368,
+   "rows_invalid": 1354,
+   "rows_negative_clipped": 284,
+   "rows_duplicate_hours": 46,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2025-03-06",
+   "rows_total": 48915,
+   "rows_kept_pollutants": 31425,
+   "rows_invalid": 1315,
+   "rows_negative_clipped": 207,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-03-07",
+   "rows_total": 48696,
+   "rows_kept_pollutants": 31248,
+   "rows_invalid": 1073,
+   "rows_negative_clipped": 224,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1273
+  },
+  {
+   "date": "2025-03-08",
+   "rows_total": 48672,
+   "rows_kept_pollutants": 31224,
+   "rows_invalid": 846,
+   "rows_negative_clipped": 227,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-03-09",
+   "rows_total": 48672,
+   "rows_kept_pollutants": 31224,
+   "rows_invalid": 966,
+   "rows_negative_clipped": 225,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1267
+  },
+  {
+   "date": "2025-03-10",
+   "rows_total": 48768,
+   "rows_kept_pollutants": 31320,
+   "rows_invalid": 1455,
+   "rows_negative_clipped": 310,
+   "rows_duplicate_hours": 119,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-03-11",
+   "rows_total": 48936,
+   "rows_kept_pollutants": 31440,
+   "rows_invalid": 1489,
+   "rows_negative_clipped": 423,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1274
+  },
+  {
+   "date": "2025-03-12",
+   "rows_total": 49008,
+   "rows_kept_pollutants": 31512,
+   "rows_invalid": 1429,
+   "rows_negative_clipped": 303,
+   "rows_duplicate_hours": 118,
+   "station_pollutant_days": 1275
+  },
+  {
+   "date": "2025-03-13",
+   "rows_total": 48936,
+   "rows_kept_pollutants": 31440,
+   "rows_invalid": 1505,
+   "rows_negative_clipped": 382,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-03-14",
+   "rows_total": 48816,
+   "rows_kept_pollutants": 31368,
+   "rows_invalid": 1327,
+   "rows_negative_clipped": 338,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-03-15",
+   "rows_total": 48600,
+   "rows_kept_pollutants": 31200,
+   "rows_invalid": 1235,
+   "rows_negative_clipped": 274,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-03-16",
+   "rows_total": 48624,
+   "rows_kept_pollutants": 31224,
+   "rows_invalid": 1190,
+   "rows_negative_clipped": 292,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1251
+  },
+  {
+   "date": "2025-03-17",
+   "rows_total": 48912,
+   "rows_kept_pollutants": 31416,
+   "rows_invalid": 1522,
+   "rows_negative_clipped": 219,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1273
+  },
+  {
+   "date": "2025-03-18",
+   "rows_total": 48984,
+   "rows_kept_pollutants": 31488,
+   "rows_invalid": 1374,
+   "rows_negative_clipped": 210,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-03-19",
+   "rows_total": 48878,
+   "rows_kept_pollutants": 31382,
+   "rows_invalid": 1376,
+   "rows_negative_clipped": 191,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2025-03-20",
+   "rows_total": 48902,
+   "rows_kept_pollutants": 31406,
+   "rows_invalid": 1253,
+   "rows_negative_clipped": 196,
+   "rows_duplicate_hours": 117,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2025-03-21",
+   "rows_total": 48864,
+   "rows_kept_pollutants": 31416,
+   "rows_invalid": 1116,
+   "rows_negative_clipped": 135,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1281
+  },
+  {
+   "date": "2025-03-22",
+   "rows_total": 48848,
+   "rows_kept_pollutants": 31416,
+   "rows_invalid": 990,
+   "rows_negative_clipped": 337,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-03-23",
+   "rows_total": 48696,
+   "rows_kept_pollutants": 31296,
+   "rows_invalid": 976,
+   "rows_negative_clipped": 495,
+   "rows_duplicate_hours": 118,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-03-24",
+   "rows_total": 48648,
+   "rows_kept_pollutants": 31224,
+   "rows_invalid": 1308,
+   "rows_negative_clipped": 338,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-03-25",
+   "rows_total": 48888,
+   "rows_kept_pollutants": 31416,
+   "rows_invalid": 1324,
+   "rows_negative_clipped": 396,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2025-03-26",
+   "rows_total": 48864,
+   "rows_kept_pollutants": 31392,
+   "rows_invalid": 1317,
+   "rows_negative_clipped": 308,
+   "rows_duplicate_hours": 109,
+   "station_pollutant_days": 1271
+  },
+  {
+   "date": "2025-03-27",
+   "rows_total": 48816,
+   "rows_kept_pollutants": 31344,
+   "rows_invalid": 1191,
+   "rows_negative_clipped": 254,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1274
+  },
+  {
+   "date": "2025-03-28",
+   "rows_total": 48696,
+   "rows_kept_pollutants": 31272,
+   "rows_invalid": 991,
+   "rows_negative_clipped": 226,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1279
+  },
+  {
+   "date": "2025-03-29",
+   "rows_total": 48576,
+   "rows_kept_pollutants": 31200,
+   "rows_invalid": 849,
+   "rows_negative_clipped": 288,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-03-30",
+   "rows_total": 48480,
+   "rows_kept_pollutants": 31152,
+   "rows_invalid": 917,
+   "rows_negative_clipped": 270,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-03-31",
+   "rows_total": 48552,
+   "rows_kept_pollutants": 31200,
+   "rows_invalid": 1275,
+   "rows_negative_clipped": 285,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1275
+  },
+  {
+   "date": "2025-04-01",
+   "rows_total": 48576,
+   "rows_kept_pollutants": 31152,
+   "rows_invalid": 1131,
+   "rows_negative_clipped": 259,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-04-02",
+   "rows_total": 48654,
+   "rows_kept_pollutants": 31182,
+   "rows_invalid": 1213,
+   "rows_negative_clipped": 209,
+   "rows_duplicate_hours": 118,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-04-03",
+   "rows_total": 48504,
+   "rows_kept_pollutants": 31080,
+   "rows_invalid": 1036,
+   "rows_negative_clipped": 241,
+   "rows_duplicate_hours": 46,
+   "station_pollutant_days": 1267
+  },
+  {
+   "date": "2025-04-04",
+   "rows_total": 48720,
+   "rows_kept_pollutants": 31272,
+   "rows_invalid": 1093,
+   "rows_negative_clipped": 186,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1274
+  },
+  {
+   "date": "2025-04-05",
+   "rows_total": 48648,
+   "rows_kept_pollutants": 31200,
+   "rows_invalid": 982,
+   "rows_negative_clipped": 207,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-04-06",
+   "rows_total": 48504,
+   "rows_kept_pollutants": 31104,
+   "rows_invalid": 917,
+   "rows_negative_clipped": 271,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-04-07",
+   "rows_total": 48678,
+   "rows_kept_pollutants": 31212,
+   "rows_invalid": 1288,
+   "rows_negative_clipped": 277,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1271
+  },
+  {
+   "date": "2025-04-08",
+   "rows_total": 48768,
+   "rows_kept_pollutants": 31296,
+   "rows_invalid": 1349,
+   "rows_negative_clipped": 285,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-04-09",
+   "rows_total": 48665,
+   "rows_kept_pollutants": 31193,
+   "rows_invalid": 1482,
+   "rows_negative_clipped": 230,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1267
+  },
+  {
+   "date": "2025-04-10",
+   "rows_total": 48624,
+   "rows_kept_pollutants": 31200,
+   "rows_invalid": 1384,
+   "rows_negative_clipped": 191,
+   "rows_duplicate_hours": 118,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-04-11",
+   "rows_total": 48456,
+   "rows_kept_pollutants": 31080,
+   "rows_invalid": 1147,
+   "rows_negative_clipped": 212,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-04-12",
+   "rows_total": 48432,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 1107,
+   "rows_negative_clipped": 183,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-04-13",
+   "rows_total": 48332,
+   "rows_kept_pollutants": 31018,
+   "rows_invalid": 1193,
+   "rows_negative_clipped": 290,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-04-14",
+   "rows_total": 48504,
+   "rows_kept_pollutants": 31128,
+   "rows_invalid": 1396,
+   "rows_negative_clipped": 301,
+   "rows_duplicate_hours": 110,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-04-15",
+   "rows_total": 48612,
+   "rows_kept_pollutants": 31196,
+   "rows_invalid": 1349,
+   "rows_negative_clipped": 400,
+   "rows_duplicate_hours": 120,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-04-16",
+   "rows_total": 48480,
+   "rows_kept_pollutants": 31104,
+   "rows_invalid": 1296,
+   "rows_negative_clipped": 436,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-04-17",
+   "rows_total": 48445,
+   "rows_kept_pollutants": 31069,
+   "rows_invalid": 1320,
+   "rows_negative_clipped": 354,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-04-18",
+   "rows_total": 48400,
+   "rows_kept_pollutants": 31076,
+   "rows_invalid": 1091,
+   "rows_negative_clipped": 360,
+   "rows_duplicate_hours": 93,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-04-19",
+   "rows_total": 48207,
+   "rows_kept_pollutants": 30965,
+   "rows_invalid": 965,
+   "rows_negative_clipped": 318,
+   "rows_duplicate_hours": 95,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-04-20",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 974,
+   "rows_negative_clipped": 587,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-04-21",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 959,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1249
+  },
+  {
+   "date": "2025-04-22",
+   "rows_total": 48165,
+   "rows_kept_pollutants": 30943,
+   "rows_invalid": 1126,
+   "rows_negative_clipped": 322,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-04-23",
+   "rows_total": 48144,
+   "rows_kept_pollutants": 30936,
+   "rows_invalid": 1099,
+   "rows_negative_clipped": 375,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-04-24",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 1232,
+   "rows_negative_clipped": 347,
+   "rows_duplicate_hours": 96,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-04-25",
+   "rows_total": 48226,
+   "rows_kept_pollutants": 30970,
+   "rows_invalid": 1135,
+   "rows_negative_clipped": 298,
+   "rows_duplicate_hours": 90,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-04-26",
+   "rows_total": 48240,
+   "rows_kept_pollutants": 30960,
+   "rows_invalid": 970,
+   "rows_negative_clipped": 276,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-04-27",
+   "rows_total": 48240,
+   "rows_kept_pollutants": 30960,
+   "rows_invalid": 1012,
+   "rows_negative_clipped": 411,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-04-28",
+   "rows_total": 48234,
+   "rows_kept_pollutants": 30954,
+   "rows_invalid": 1202,
+   "rows_negative_clipped": 316,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-04-29",
+   "rows_total": 48264,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 1204,
+   "rows_negative_clipped": 255,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-04-30",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31008,
+   "rows_invalid": 1040,
+   "rows_negative_clipped": 234,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-05-01",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 786,
+   "rows_negative_clipped": 298,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-05-02",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 856,
+   "rows_negative_clipped": 245,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-05-03",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 845,
+   "rows_negative_clipped": 260,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-05-04",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 969,
+   "rows_negative_clipped": 353,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-05-05",
+   "rows_total": 48336,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 1139,
+   "rows_negative_clipped": 367,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-05-06",
+   "rows_total": 48264,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 1082,
+   "rows_negative_clipped": 269,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-05-07",
+   "rows_total": 48264,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 1206,
+   "rows_negative_clipped": 249,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-05-08",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30888,
+   "rows_invalid": 924,
+   "rows_negative_clipped": 274,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-05-09",
+   "rows_total": 48264,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 1153,
+   "rows_negative_clipped": 257,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1266
+  },
+  {
+   "date": "2025-05-10",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 884,
+   "rows_negative_clipped": 279,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-05-11",
+   "rows_total": 47760,
+   "rows_kept_pollutants": 30696,
+   "rows_invalid": 822,
+   "rows_negative_clipped": 329,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1250
+  },
+  {
+   "date": "2025-05-12",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 1216,
+   "rows_negative_clipped": 372,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-05-13",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 1199,
+   "rows_negative_clipped": 360,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-05-14",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 1394,
+   "rows_negative_clipped": 369,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-05-15",
+   "rows_total": 48144,
+   "rows_kept_pollutants": 30960,
+   "rows_invalid": 1337,
+   "rows_negative_clipped": 328,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-05-16",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 1171,
+   "rows_negative_clipped": 259,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-05-17",
+   "rows_total": 47736,
+   "rows_kept_pollutants": 30696,
+   "rows_invalid": 1006,
+   "rows_negative_clipped": 263,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1245
+  },
+  {
+   "date": "2025-05-18",
+   "rows_total": 47376,
+   "rows_kept_pollutants": 30456,
+   "rows_invalid": 979,
+   "rows_negative_clipped": 353,
+   "rows_duplicate_hours": 32,
+   "station_pollutant_days": 1235
+  },
+  {
+   "date": "2025-05-19",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30888,
+   "rows_invalid": 1379,
+   "rows_negative_clipped": 257,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-05-20",
+   "rows_total": 48096,
+   "rows_kept_pollutants": 30912,
+   "rows_invalid": 1187,
+   "rows_negative_clipped": 336,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-05-21",
+   "rows_total": 48192,
+   "rows_kept_pollutants": 31008,
+   "rows_invalid": 1191,
+   "rows_negative_clipped": 381,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-05-22",
+   "rows_total": 48264,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 1105,
+   "rows_negative_clipped": 429,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1266
+  },
+  {
+   "date": "2025-05-23",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 933,
+   "rows_negative_clipped": 429,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1266
+  },
+  {
+   "date": "2025-05-24",
+   "rows_total": 48336,
+   "rows_kept_pollutants": 31104,
+   "rows_invalid": 935,
+   "rows_negative_clipped": 431,
+   "rows_duplicate_hours": 96,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-05-25",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 980,
+   "rows_negative_clipped": 494,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-05-26",
+   "rows_total": 48284,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 1306,
+   "rows_negative_clipped": 478,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-05-27",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31080,
+   "rows_invalid": 1281,
+   "rows_negative_clipped": 450,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1259
+  },
+  {
+   "date": "2025-05-28",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 1199,
+   "rows_negative_clipped": 449,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-05-29",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 961,
+   "rows_negative_clipped": 465,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-05-30",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 1060,
+   "rows_negative_clipped": 372,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-05-31",
+   "rows_total": 48288,
+   "rows_kept_pollutants": 31056,
+   "rows_invalid": 1147,
+   "rows_negative_clipped": 360,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-06-01",
+   "rows_total": 48120,
+   "rows_kept_pollutants": 30936,
+   "rows_invalid": 1168,
+   "rows_negative_clipped": 427,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-06-02",
+   "rows_total": 48258,
+   "rows_kept_pollutants": 31030,
+   "rows_invalid": 1513,
+   "rows_negative_clipped": 347,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1259
+  },
+  {
+   "date": "2025-06-03",
+   "rows_total": 48096,
+   "rows_kept_pollutants": 30912,
+   "rows_invalid": 1285,
+   "rows_negative_clipped": 289,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-06-04",
+   "rows_total": 48247,
+   "rows_kept_pollutants": 31041,
+   "rows_invalid": 1374,
+   "rows_negative_clipped": 425,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-06-05",
+   "rows_total": 48306,
+   "rows_kept_pollutants": 31074,
+   "rows_invalid": 1189,
+   "rows_negative_clipped": 500,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-06-06",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31080,
+   "rows_invalid": 1063,
+   "rows_negative_clipped": 546,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1271
+  },
+  {
+   "date": "2025-06-07",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 738,
+   "rows_negative_clipped": 594,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-06-08",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 797,
+   "rows_negative_clipped": 558,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-06-09",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 915,
+   "rows_negative_clipped": 449,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-06-10",
+   "rows_total": 48264,
+   "rows_kept_pollutants": 31032,
+   "rows_invalid": 1194,
+   "rows_negative_clipped": 409,
+   "rows_duplicate_hours": 46,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-06-11",
+   "rows_total": 48284,
+   "rows_kept_pollutants": 31066,
+   "rows_invalid": 1144,
+   "rows_negative_clipped": 286,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1272
+  },
+  {
+   "date": "2025-06-12",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31080,
+   "rows_invalid": 1194,
+   "rows_negative_clipped": 299,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-06-13",
+   "rows_total": 48312,
+   "rows_kept_pollutants": 31080,
+   "rows_invalid": 1243,
+   "rows_negative_clipped": 443,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-06-14",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1123,
+   "rows_negative_clipped": 412,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1242
+  },
+  {
+   "date": "2025-06-15",
+   "rows_total": 47760,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 1300,
+   "rows_negative_clipped": 520,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1237
+  },
+  {
+   "date": "2025-06-16",
+   "rows_total": 48096,
+   "rows_kept_pollutants": 30960,
+   "rows_invalid": 1374,
+   "rows_negative_clipped": 389,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-06-17",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30936,
+   "rows_invalid": 1027,
+   "rows_negative_clipped": 311,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-06-18",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30936,
+   "rows_invalid": 1244,
+   "rows_negative_clipped": 269,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-06-19",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 1185,
+   "rows_negative_clipped": 263,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-06-20",
+   "rows_total": 48168,
+   "rows_kept_pollutants": 30984,
+   "rows_invalid": 1080,
+   "rows_negative_clipped": 268,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-06-21",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 971,
+   "rows_negative_clipped": 289,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1250
+  },
+  {
+   "date": "2025-06-22",
+   "rows_total": 47688,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 929,
+   "rows_negative_clipped": 497,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1245
+  },
+  {
+   "date": "2025-06-23",
+   "rows_total": 47736,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1217,
+   "rows_negative_clipped": 452,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-06-24",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1207,
+   "rows_negative_clipped": 399,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-06-25",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30912,
+   "rows_invalid": 1334,
+   "rows_negative_clipped": 339,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-06-26",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1312,
+   "rows_negative_clipped": 368,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-06-27",
+   "rows_total": 48096,
+   "rows_kept_pollutants": 30912,
+   "rows_invalid": 1258,
+   "rows_negative_clipped": 523,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1259
+  },
+  {
+   "date": "2025-06-28",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30912,
+   "rows_invalid": 1237,
+   "rows_negative_clipped": 579,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-06-29",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1297,
+   "rows_negative_clipped": 425,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1239
+  },
+  {
+   "date": "2025-06-30",
+   "rows_total": 48096,
+   "rows_kept_pollutants": 30960,
+   "rows_invalid": 1556,
+   "rows_negative_clipped": 379,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-07-01",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30936,
+   "rows_invalid": 1671,
+   "rows_negative_clipped": 462,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1251
+  },
+  {
+   "date": "2025-07-02",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30936,
+   "rows_invalid": 1581,
+   "rows_negative_clipped": 457,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-07-03",
+   "rows_total": 48126,
+   "rows_kept_pollutants": 30966,
+   "rows_invalid": 1238,
+   "rows_negative_clipped": 403,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-07-04",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30912,
+   "rows_invalid": 1181,
+   "rows_negative_clipped": 283,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-07-05",
+   "rows_total": 47592,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 911,
+   "rows_negative_clipped": 357,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1241
+  },
+  {
+   "date": "2025-07-06",
+   "rows_total": 47568,
+   "rows_kept_pollutants": 30600,
+   "rows_invalid": 917,
+   "rows_negative_clipped": 476,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1242
+  },
+  {
+   "date": "2025-07-07",
+   "rows_total": 47736,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1334,
+   "rows_negative_clipped": 594,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-07-08",
+   "rows_total": 47688,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 1341,
+   "rows_negative_clipped": 384,
+   "rows_duplicate_hours": 8,
+   "station_pollutant_days": 1246
+  },
+  {
+   "date": "2025-07-09",
+   "rows_total": 47496,
+   "rows_kept_pollutants": 30528,
+   "rows_invalid": 1328,
+   "rows_negative_clipped": 386,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1246
+  },
+  {
+   "date": "2025-07-10",
+   "rows_total": 47460,
+   "rows_kept_pollutants": 30504,
+   "rows_invalid": 1150,
+   "rows_negative_clipped": 317,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-07-11",
+   "rows_total": 47466,
+   "rows_kept_pollutants": 30518,
+   "rows_invalid": 1008,
+   "rows_negative_clipped": 364,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-07-12",
+   "rows_total": 47280,
+   "rows_kept_pollutants": 30408,
+   "rows_invalid": 804,
+   "rows_negative_clipped": 332,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1240
+  },
+  {
+   "date": "2025-07-13",
+   "rows_total": 47424,
+   "rows_kept_pollutants": 30504,
+   "rows_invalid": 1005,
+   "rows_negative_clipped": 359,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-07-14",
+   "rows_total": 47184,
+   "rows_kept_pollutants": 30360,
+   "rows_invalid": 1044,
+   "rows_negative_clipped": 443,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1234
+  },
+  {
+   "date": "2025-07-15",
+   "rows_total": 47256,
+   "rows_kept_pollutants": 30384,
+   "rows_invalid": 1048,
+   "rows_negative_clipped": 389,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1245
+  },
+  {
+   "date": "2025-07-16",
+   "rows_total": 47448,
+   "rows_kept_pollutants": 30528,
+   "rows_invalid": 1342,
+   "rows_negative_clipped": 444,
+   "rows_duplicate_hours": 26,
+   "station_pollutant_days": 1244
+  },
+  {
+   "date": "2025-07-17",
+   "rows_total": 47592,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 1246,
+   "rows_negative_clipped": 448,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1246
+  },
+  {
+   "date": "2025-07-18",
+   "rows_total": 47904,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 1217,
+   "rows_negative_clipped": 382,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-07-19",
+   "rows_total": 47448,
+   "rows_kept_pollutants": 30528,
+   "rows_invalid": 783,
+   "rows_negative_clipped": 373,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-07-20",
+   "rows_total": 47424,
+   "rows_kept_pollutants": 30504,
+   "rows_invalid": 877,
+   "rows_negative_clipped": 621,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1242
+  },
+  {
+   "date": "2025-07-21",
+   "rows_total": 47664,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 1078,
+   "rows_negative_clipped": 580,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-07-22",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 1094,
+   "rows_negative_clipped": 571,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-07-23",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 1126,
+   "rows_negative_clipped": 556,
+   "rows_duplicate_hours": 46,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-07-24",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 1123,
+   "rows_negative_clipped": 619,
+   "rows_duplicate_hours": 28,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-07-25",
+   "rows_total": 47963,
+   "rows_kept_pollutants": 30858,
+   "rows_invalid": 727,
+   "rows_negative_clipped": 508,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1266
+  },
+  {
+   "date": "2025-07-26",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 598,
+   "rows_negative_clipped": 491,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-07-27",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 703,
+   "rows_negative_clipped": 621,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-07-28",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 928,
+   "rows_negative_clipped": 364,
+   "rows_duplicate_hours": 44,
+   "station_pollutant_days": 1266
+  },
+  {
+   "date": "2025-07-29",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 906,
+   "rows_negative_clipped": 437,
+   "rows_duplicate_hours": 44,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-07-30",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 888,
+   "rows_negative_clipped": 464,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-07-31",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 798,
+   "rows_negative_clipped": 425,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-08-01",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 618,
+   "rows_negative_clipped": 515,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-08-02",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 507,
+   "rows_negative_clipped": 392,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-08-03",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 571,
+   "rows_negative_clipped": 468,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-08-04",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 821,
+   "rows_negative_clipped": 533,
+   "rows_duplicate_hours": 47,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-08-05",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 773,
+   "rows_negative_clipped": 421,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1271
+  },
+  {
+   "date": "2025-08-06",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 706,
+   "rows_negative_clipped": 278,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-08-07",
+   "rows_total": 48041,
+   "rows_kept_pollutants": 30809,
+   "rows_invalid": 637,
+   "rows_negative_clipped": 285,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-08-08",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 542,
+   "rows_negative_clipped": 335,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-08-09",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 447,
+   "rows_negative_clipped": 342,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-08-10",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 510,
+   "rows_negative_clipped": 348,
+   "rows_duplicate_hours": 44,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-08-11",
+   "rows_total": 47771,
+   "rows_kept_pollutants": 30696,
+   "rows_invalid": 685,
+   "rows_negative_clipped": 312,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1270
+  },
+  {
+   "date": "2025-08-12",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 810,
+   "rows_negative_clipped": 314,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-08-13",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1097,
+   "rows_negative_clipped": 297,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-08-14",
+   "rows_total": 47878,
+   "rows_kept_pollutants": 30815,
+   "rows_invalid": 1017,
+   "rows_negative_clipped": 399,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-08-15",
+   "rows_total": 47592,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 591,
+   "rows_negative_clipped": 327,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-08-16",
+   "rows_total": 47592,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 621,
+   "rows_negative_clipped": 343,
+   "rows_duplicate_hours": 26,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-08-17",
+   "rows_total": 47592,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 681,
+   "rows_negative_clipped": 428,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-08-18",
+   "rows_total": 47784,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 984,
+   "rows_negative_clipped": 315,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-08-19",
+   "rows_total": 47784,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 961,
+   "rows_negative_clipped": 270,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-08-20",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 959,
+   "rows_negative_clipped": 426,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-08-21",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 920,
+   "rows_negative_clipped": 423,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-08-22",
+   "rows_total": 47736,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 833,
+   "rows_negative_clipped": 385,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1259
+  },
+  {
+   "date": "2025-08-23",
+   "rows_total": 47688,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 695,
+   "rows_negative_clipped": 411,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-08-24",
+   "rows_total": 47664,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 756,
+   "rows_negative_clipped": 372,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1251
+  },
+  {
+   "date": "2025-08-25",
+   "rows_total": 47754,
+   "rows_kept_pollutants": 30692,
+   "rows_invalid": 1173,
+   "rows_negative_clipped": 293,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-08-26",
+   "rows_total": 47664,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 1012,
+   "rows_negative_clipped": 314,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-08-27",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1045,
+   "rows_negative_clipped": 464,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-08-28",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 1210,
+   "rows_negative_clipped": 487,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-08-29",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1086,
+   "rows_negative_clipped": 530,
+   "rows_duplicate_hours": 46,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-08-30",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1066,
+   "rows_negative_clipped": 524,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-08-31",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1137,
+   "rows_negative_clipped": 635,
+   "rows_duplicate_hours": 48,
+   "station_pollutant_days": 1241
+  },
+  {
+   "date": "2025-09-01",
+   "rows_total": 47875,
+   "rows_kept_pollutants": 30763,
+   "rows_invalid": 1522,
+   "rows_negative_clipped": 571,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1251
+  },
+  {
+   "date": "2025-09-02",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1462,
+   "rows_negative_clipped": 543,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1250
+  },
+  {
+   "date": "2025-09-03",
+   "rows_total": 47822,
+   "rows_kept_pollutants": 30758,
+   "rows_invalid": 1395,
+   "rows_negative_clipped": 451,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-09-04",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1549,
+   "rows_negative_clipped": 499,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1250
+  },
+  {
+   "date": "2025-09-05",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1397,
+   "rows_negative_clipped": 501,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1251
+  },
+  {
+   "date": "2025-09-06",
+   "rows_total": 47664,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 985,
+   "rows_negative_clipped": 475,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1242
+  },
+  {
+   "date": "2025-09-07",
+   "rows_total": 47520,
+   "rows_kept_pollutants": 30552,
+   "rows_invalid": 1039,
+   "rows_negative_clipped": 385,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1238
+  },
+  {
+   "date": "2025-09-08",
+   "rows_total": 47736,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 1485,
+   "rows_negative_clipped": 358,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1246
+  },
+  {
+   "date": "2025-09-09",
+   "rows_total": 47731,
+   "rows_kept_pollutants": 30669,
+   "rows_invalid": 1532,
+   "rows_negative_clipped": 468,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-09-10",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 1669,
+   "rows_negative_clipped": 443,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-09-11",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 1499,
+   "rows_negative_clipped": 583,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-09-12",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 1125,
+   "rows_negative_clipped": 547,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-09-13",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 828,
+   "rows_negative_clipped": 480,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-09-14",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 999,
+   "rows_negative_clipped": 851,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-09-15",
+   "rows_total": 47856,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1225,
+   "rows_negative_clipped": 777,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1259
+  },
+  {
+   "date": "2025-09-16",
+   "rows_total": 47784,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1139,
+   "rows_negative_clipped": 529,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-09-17",
+   "rows_total": 47904,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1074,
+   "rows_negative_clipped": 373,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-09-18",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 932,
+   "rows_negative_clipped": 481,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-09-19",
+   "rows_total": 47688,
+   "rows_kept_pollutants": 30696,
+   "rows_invalid": 971,
+   "rows_negative_clipped": 359,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-09-20",
+   "rows_total": 47664,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 978,
+   "rows_negative_clipped": 392,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1246
+  },
+  {
+   "date": "2025-09-21",
+   "rows_total": 47592,
+   "rows_kept_pollutants": 30600,
+   "rows_invalid": 1128,
+   "rows_negative_clipped": 626,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1242
+  },
+  {
+   "date": "2025-09-22",
+   "rows_total": 47856,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1356,
+   "rows_negative_clipped": 611,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-09-23",
+   "rows_total": 47866,
+   "rows_kept_pollutants": 30782,
+   "rows_invalid": 1118,
+   "rows_negative_clipped": 609,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1267
+  },
+  {
+   "date": "2025-09-24",
+   "rows_total": 47988,
+   "rows_kept_pollutants": 30852,
+   "rows_invalid": 1043,
+   "rows_negative_clipped": 537,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-09-25",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 878,
+   "rows_negative_clipped": 477,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1269
+  },
+  {
+   "date": "2025-09-26",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 758,
+   "rows_negative_clipped": 386,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1266
+  },
+  {
+   "date": "2025-09-27",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 802,
+   "rows_negative_clipped": 370,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-09-28",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 840,
+   "rows_negative_clipped": 390,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-09-29",
+   "rows_total": 47958,
+   "rows_kept_pollutants": 30798,
+   "rows_invalid": 1016,
+   "rows_negative_clipped": 349,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-09-30",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 996,
+   "rows_negative_clipped": 387,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-10-01",
+   "rows_total": 48072,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 1044,
+   "rows_negative_clipped": 343,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-10-02",
+   "rows_total": 48096,
+   "rows_kept_pollutants": 30888,
+   "rows_invalid": 1006,
+   "rows_negative_clipped": 372,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-10-03",
+   "rows_total": 48096,
+   "rows_kept_pollutants": 30888,
+   "rows_invalid": 979,
+   "rows_negative_clipped": 359,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-10-04",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1113,
+   "rows_negative_clipped": 758,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-10-05",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1115,
+   "rows_negative_clipped": 560,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-10-06",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1393,
+   "rows_negative_clipped": 340,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-10-07",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1227,
+   "rows_negative_clipped": 349,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-10-08",
+   "rows_total": 48084,
+   "rows_kept_pollutants": 30882,
+   "rows_invalid": 1327,
+   "rows_negative_clipped": 376,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-10-09",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 1193,
+   "rows_negative_clipped": 386,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-10-10",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1022,
+   "rows_negative_clipped": 375,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-10-11",
+   "rows_total": 47712,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 916,
+   "rows_negative_clipped": 404,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-10-12",
+   "rows_total": 47688,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 1022,
+   "rows_negative_clipped": 341,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-10-13",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1359,
+   "rows_negative_clipped": 350,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1249
+  },
+  {
+   "date": "2025-10-14",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1337,
+   "rows_negative_clipped": 413,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-10-15",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1300,
+   "rows_negative_clipped": 397,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-10-16",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1219,
+   "rows_negative_clipped": 415,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1249
+  },
+  {
+   "date": "2025-10-17",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 1041,
+   "rows_negative_clipped": 361,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-10-18",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 931,
+   "rows_negative_clipped": 355,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1249
+  },
+  {
+   "date": "2025-10-19",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 985,
+   "rows_negative_clipped": 456,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-10-20",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1450,
+   "rows_negative_clipped": 569,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1246
+  },
+  {
+   "date": "2025-10-21",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 1726,
+   "rows_negative_clipped": 520,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-10-22",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 1618,
+   "rows_negative_clipped": 574,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-10-23",
+   "rows_total": 48044,
+   "rows_kept_pollutants": 30838,
+   "rows_invalid": 1695,
+   "rows_negative_clipped": 791,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-10-24",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 1357,
+   "rows_negative_clipped": 499,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1250
+  },
+  {
+   "date": "2025-10-25",
+   "rows_total": 47904,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1023,
+   "rows_negative_clipped": 435,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1249
+  },
+  {
+   "date": "2025-10-26",
+   "rows_total": 47736,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 1081,
+   "rows_negative_clipped": 538,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-10-27",
+   "rows_total": 47808,
+   "rows_kept_pollutants": 30696,
+   "rows_invalid": 1282,
+   "rows_negative_clipped": 595,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-10-28",
+   "rows_total": 47976,
+   "rows_kept_pollutants": 30816,
+   "rows_invalid": 1291,
+   "rows_negative_clipped": 566,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1258
+  },
+  {
+   "date": "2025-10-29",
+   "rows_total": 47934,
+   "rows_kept_pollutants": 30788,
+   "rows_invalid": 1368,
+   "rows_negative_clipped": 448,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-10-30",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1239,
+   "rows_negative_clipped": 469,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-10-31",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1126,
+   "rows_negative_clipped": 339,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-11-01",
+   "rows_total": 47784,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 935,
+   "rows_negative_clipped": 423,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-11-02",
+   "rows_total": 47772,
+   "rows_kept_pollutants": 30708,
+   "rows_invalid": 1010,
+   "rows_negative_clipped": 587,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-11-03",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30732,
+   "rows_invalid": 1346,
+   "rows_negative_clipped": 423,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1251
+  },
+  {
+   "date": "2025-11-04",
+   "rows_total": 47712,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 1414,
+   "rows_negative_clipped": 343,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1245
+  },
+  {
+   "date": "2025-11-05",
+   "rows_total": 47784,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1278,
+   "rows_negative_clipped": 353,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1252
+  },
+  {
+   "date": "2025-11-06",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1080,
+   "rows_negative_clipped": 422,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-11-07",
+   "rows_total": 47856,
+   "rows_kept_pollutants": 30696,
+   "rows_invalid": 878,
+   "rows_negative_clipped": 508,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1259
+  },
+  {
+   "date": "2025-11-08",
+   "rows_total": 47616,
+   "rows_kept_pollutants": 30552,
+   "rows_invalid": 754,
+   "rows_negative_clipped": 441,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-11-09",
+   "rows_total": 47448,
+   "rows_kept_pollutants": 30432,
+   "rows_invalid": 819,
+   "rows_negative_clipped": 404,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1240
+  },
+  {
+   "date": "2025-11-10",
+   "rows_total": 47780,
+   "rows_kept_pollutants": 30668,
+   "rows_invalid": 1103,
+   "rows_negative_clipped": 426,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-11-11",
+   "rows_total": 47640,
+   "rows_kept_pollutants": 30576,
+   "rows_invalid": 896,
+   "rows_negative_clipped": 457,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1245
+  },
+  {
+   "date": "2025-11-12",
+   "rows_total": 47920,
+   "rows_kept_pollutants": 30764,
+   "rows_invalid": 1243,
+   "rows_negative_clipped": 400,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1259
+  },
+  {
+   "date": "2025-11-13",
+   "rows_total": 47688,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 982,
+   "rows_negative_clipped": 463,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1257
+  },
+  {
+   "date": "2025-11-14",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 879,
+   "rows_negative_clipped": 457,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-11-15",
+   "rows_total": 47712,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 798,
+   "rows_negative_clipped": 532,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1251
+  },
+  {
+   "date": "2025-11-16",
+   "rows_total": 47712,
+   "rows_kept_pollutants": 30648,
+   "rows_invalid": 839,
+   "rows_negative_clipped": 405,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-11-17",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1131,
+   "rows_negative_clipped": 471,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-11-18",
+   "rows_total": 47832,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1227,
+   "rows_negative_clipped": 475,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-11-19",
+   "rows_total": 47904,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1193,
+   "rows_negative_clipped": 478,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-11-20",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 1333,
+   "rows_negative_clipped": 663,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-11-21",
+   "rows_total": 47904,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1265,
+   "rows_negative_clipped": 602,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-11-22",
+   "rows_total": 47712,
+   "rows_kept_pollutants": 30600,
+   "rows_invalid": 820,
+   "rows_negative_clipped": 616,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-11-23",
+   "rows_total": 47688,
+   "rows_kept_pollutants": 30576,
+   "rows_invalid": 860,
+   "rows_negative_clipped": 541,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1246
+  },
+  {
+   "date": "2025-11-24",
+   "rows_total": 47952,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 1300,
+   "rows_negative_clipped": 527,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-11-25",
+   "rows_total": 47760,
+   "rows_kept_pollutants": 30600,
+   "rows_invalid": 1070,
+   "rows_negative_clipped": 571,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-11-26",
+   "rows_total": 47806,
+   "rows_kept_pollutants": 30646,
+   "rows_invalid": 1124,
+   "rows_negative_clipped": 552,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1256
+  },
+  {
+   "date": "2025-11-27",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 1137,
+   "rows_negative_clipped": 466,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1249
+  },
+  {
+   "date": "2025-11-28",
+   "rows_total": 47928,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 1104,
+   "rows_negative_clipped": 480,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-11-29",
+   "rows_total": 47880,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 890,
+   "rows_negative_clipped": 527,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1247
+  },
+  {
+   "date": "2025-11-30",
+   "rows_total": 47904,
+   "rows_kept_pollutants": 30744,
+   "rows_invalid": 917,
+   "rows_negative_clipped": 532,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-12-01",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 1017,
+   "rows_negative_clipped": 474,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-12-02",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 818,
+   "rows_negative_clipped": 526,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-12-03",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 796,
+   "rows_negative_clipped": 569,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-12-04",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 867,
+   "rows_negative_clipped": 465,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1265
+  },
+  {
+   "date": "2025-12-05",
+   "rows_total": 48024,
+   "rows_kept_pollutants": 30792,
+   "rows_invalid": 751,
+   "rows_negative_clipped": 551,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-12-06",
+   "rows_total": 47856,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 494,
+   "rows_negative_clipped": 519,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-12-07",
+   "rows_total": 47856,
+   "rows_kept_pollutants": 30672,
+   "rows_invalid": 569,
+   "rows_negative_clipped": 677,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1261
+  },
+  {
+   "date": "2025-12-08",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 952,
+   "rows_negative_clipped": 713,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1263
+  },
+  {
+   "date": "2025-12-09",
+   "rows_total": 48120,
+   "rows_kept_pollutants": 30840,
+   "rows_invalid": 1006,
+   "rows_negative_clipped": 493,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1264
+  },
+  {
+   "date": "2025-12-10",
+   "rows_total": 48144,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 938,
+   "rows_negative_clipped": 560,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1271
+  },
+  {
+   "date": "2025-12-11",
+   "rows_total": 48144,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 851,
+   "rows_negative_clipped": 597,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1268
+  },
+  {
+   "date": "2025-12-12",
+   "rows_total": 48144,
+   "rows_kept_pollutants": 30864,
+   "rows_invalid": 864,
+   "rows_negative_clipped": 536,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1262
+  },
+  {
+   "date": "2025-12-13",
+   "rows_total": 48000,
+   "rows_kept_pollutants": 30768,
+   "rows_invalid": 760,
+   "rows_negative_clipped": 695,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1255
+  },
+  {
+   "date": "2025-12-14",
+   "rows_total": 47760,
+   "rows_kept_pollutants": 30624,
+   "rows_invalid": 705,
+   "rows_negative_clipped": 660,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-12-15",
+   "rows_total": 47799,
+   "rows_kept_pollutants": 30642,
+   "rows_invalid": 1100,
+   "rows_negative_clipped": 553,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-12-16",
+   "rows_total": 47856,
+   "rows_kept_pollutants": 30684,
+   "rows_invalid": 1141,
+   "rows_negative_clipped": 574,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1260
+  },
+  {
+   "date": "2025-12-17",
+   "rows_total": 47640,
+   "rows_kept_pollutants": 30576,
+   "rows_invalid": 960,
+   "rows_negative_clipped": 649,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1254
+  },
+  {
+   "date": "2025-12-18",
+   "rows_total": 47454,
+   "rows_kept_pollutants": 30462,
+   "rows_invalid": 966,
+   "rows_negative_clipped": 460,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1249
+  },
+  {
+   "date": "2025-12-19",
+   "rows_total": 47520,
+   "rows_kept_pollutants": 30504,
+   "rows_invalid": 834,
+   "rows_negative_clipped": 523,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1253
+  },
+  {
+   "date": "2025-12-20",
+   "rows_total": 47304,
+   "rows_kept_pollutants": 30384,
+   "rows_invalid": 740,
+   "rows_negative_clipped": 504,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1239
+  },
+  {
+   "date": "2025-12-21",
+   "rows_total": 47256,
+   "rows_kept_pollutants": 30336,
+   "rows_invalid": 719,
+   "rows_negative_clipped": 525,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1237
+  },
+  {
+   "date": "2025-12-22",
+   "rows_total": 47301,
+   "rows_kept_pollutants": 30381,
+   "rows_invalid": 1007,
+   "rows_negative_clipped": 606,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1240
+  },
+  {
+   "date": "2025-12-23",
+   "rows_total": 47280,
+   "rows_kept_pollutants": 30360,
+   "rows_invalid": 1013,
+   "rows_negative_clipped": 568,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1241
+  },
+  {
+   "date": "2025-12-24",
+   "rows_total": 47400,
+   "rows_kept_pollutants": 30432,
+   "rows_invalid": 773,
+   "rows_negative_clipped": 654,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1248
+  },
+  {
+   "date": "2025-12-25",
+   "rows_total": 47256,
+   "rows_kept_pollutants": 30336,
+   "rows_invalid": 712,
+   "rows_negative_clipped": 639,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1242
+  },
+  {
+   "date": "2025-12-26",
+   "rows_total": 47376,
+   "rows_kept_pollutants": 30408,
+   "rows_invalid": 927,
+   "rows_negative_clipped": 609,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1239
+  },
+  {
+   "date": "2025-12-27",
+   "rows_total": 47256,
+   "rows_kept_pollutants": 30288,
+   "rows_invalid": 825,
+   "rows_negative_clipped": 598,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1233
+  },
+  {
+   "date": "2025-12-28",
+   "rows_total": 47232,
+   "rows_kept_pollutants": 30264,
+   "rows_invalid": 824,
+   "rows_negative_clipped": 515,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1230
+  },
+  {
+   "date": "2025-12-29",
+   "rows_total": 47616,
+   "rows_kept_pollutants": 30552,
+   "rows_invalid": 1301,
+   "rows_negative_clipped": 406,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1243
+  },
+  {
+   "date": "2025-12-30",
+   "rows_total": 47664,
+   "rows_kept_pollutants": 30576,
+   "rows_invalid": 1051,
+   "rows_negative_clipped": 467,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1250
+  },
+  {
+   "date": "2025-12-31",
+   "rows_total": 47904,
+   "rows_kept_pollutants": 30720,
+   "rows_invalid": 861,
+   "rows_negative_clipped": 379,
+   "rows_duplicate_hours": 0,
+   "station_pollutant_days": 1257
+  }
+ ],
+ "builder": "fetch_lite.py"
+}
